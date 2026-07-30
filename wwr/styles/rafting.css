@@ -320,3 +320,10 @@ button {
 button:hover {
     background-color: var(--secondary-color);
 }
+
+.contact-info iframe {
+    width: 100%;
+    max-width: 840px;
+    height: 300px;
+    border: 0;
+}
