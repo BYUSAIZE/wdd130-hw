@@ -28,7 +28,23 @@
     </header>
 
     <main>
+        <div class="hero">
+            <img src="images/larger-banner-hero.jpg" alt="Rafting Adventure">
 
+            <h1>Contact Rapid Adventures Rafting</h1>
+
+            <article>
+                <h2>We're Here to Help</h2>
+
+                <img src="images/happy-man.jpg" alt="Customer Service Representative">
+
+                <p>
+                    Have questions about rafting trips, reservations, or our services?
+                    Contact our friendly team and we'll be happy to help you plan your next
+                    adventure.
+                </p>
+            </article>
+        </div>
         <!-- Contact Information -->
         <section class="contact-info">
 
@@ -64,7 +80,7 @@
             </figure>
 
             <figure>
-                <img src="images/pro.jpeg" alt="Prosper Saize">
+                <img src="images/sky.jpg" alt="Prosper Saize">
                 <figcaption>Prosper Saize- Reservations Manager</figcaption>
             </figure>
 
@@ -87,14 +103,16 @@
 
                     <legend>Purpose of your message</legend>
 
-                    <label>
-                        <input type="radio" name="purpose" value="general" required>
-                        General Inquiry
-                    </label>
+                    <input type="radio" id="general" name="purpose" value="general" required>
+                    <label for="general">General Inquiry</label>
 
-                    <label>
-                        <input type="radio" name="purpose" value="reservation">
-                        Reservation Question
+                    <input type="radio" id="reservation" name="purpose" value="reservation">
+                    <label for="reservation">Reservation Question</label>
+
+                    <input type="radio" id="website" name="purpose" value="website">
+                    <label for="website">Website Suggestion</label>
+                    <input type="radio" name="purpose" value="reservation">
+                    Reservation Question
                     </label>
 
                     <label>
@@ -107,9 +125,8 @@
                 <label for="message">Message</label>
 
                 <textarea id="message" name="message" rows="6" required></textarea>
-
-                <label>
-                    <input type="checkbox" name="newsletter">
+                <input type="checkbox" id="newsletter" name="newsletter">
+                <label for="newsletter">
                     Please subscribe me to the monthly newsletter
                 </label>
 
