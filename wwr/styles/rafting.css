@@ -320,3 +320,71 @@ button {
 button:hover {
     background-color: var(--secondary-color);
 }
+
+/* Trips Hero */
+
+.trips-hero {
+    position: relative;
+}
+
+.trips-hero img {
+    width: 100%;
+    display: block;
+}
+
+.hero-text {
+    position: absolute;
+    top: 40%;
+    left: 10%;
+    color: white;
+    background: rgba(0, 0, 0, .5);
+    padding: 20px;
+}
+
+.button {
+    display: inline-block;
+    background: #0a6ebd;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.trip-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 40px 0;
+}
+
+.trip {
+    text-align: center;
+}
+
+.trip img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.trip-table {
+    margin: 40px 0;
+}
+
+.trip-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.trip-table th,
+.trip-table td {
+    border: 1px solid #999;
+    padding: 12px;
+    text-align: center;
+}
+
+.trip-table th {
+    background: #0a6ebd;
+    color: white;
+}
